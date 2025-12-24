@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env/
+
+# Large files
+models/*.npy
+data/processed/
+data/datasets/
+
+# OS
+.DS_Store
+Thumbs.db
